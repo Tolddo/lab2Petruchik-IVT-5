@@ -264,26 +264,3 @@ php artisan route:list
 php artisan bot:poll --once
 ```
 
-## Материалы отчета
-
-В папке `docs` находятся:
-
-- `flowchart.png` - блок-схема приложения;
-- `flowchart.mmd` - исходник блок-схемы;
-- `screenshots` - скриншоты работы бота;
-- `Отчет_Лабораторная_работа_2_Петручик_Вадим_ИВТ-5.docx` - отчет.
-
-## Перед публикацией на GitHub
-
-В репозиторий не должны попадать:
-
-- `.env`;
-- настоящий Telegram-токен;
-- `database/database.sqlite`;
-- `vendor`;
-- `node_modules`;
-- `storage/logs`;
-- `.phpunit.result.cache`;
-- файлы ключей и токенов.
-
-Эти файлы закрыты через `.gitignore`.
